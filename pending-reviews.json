@@ -1,0 +1,41 @@
+{
+  "status": "awaiting_individual_review_links",
+  "received_date": "2026-12-06",
+  "source": "Owner-provided Yelp screenshots",
+  "source_profile_url": "https://www.yelp.com/biz/oliver-club-barber-shop-los-angeles-2",
+  "location": "Arts District",
+  "notes": "These three reviews are not yet included in the published archive. Relative dates are transcribed from screenshots; the screenshot capture date and exact posting dates are unverified. Add verified individual review URLs before publishing.",
+  "reviews": [
+    {
+      "name": "Jorge G.",
+      "rating": 5,
+      "relative_date_as_shown": "6 days ago",
+      "posted_date": null,
+      "individual_review_url": null,
+      "mentions_patrick": false,
+      "text": "Got a fresh taper I really liked the ambiance and the fresh cut\nService is amazing and the vibe was fire"
+    },
+    {
+      "name": "David F.",
+      "rating": 5,
+      "relative_date_as_shown": "3 days ago",
+      "posted_date": null,
+      "individual_review_url": null,
+      "mentions_patrick": true,
+      "text": "I came into the shop a little skeptical as I am very anxious and claustrophobic , however Oliver club was a very pleasant breath of fresh Air. I was greeted by both barbers and received  exactly what I wanted . The vibe is comfortable . I love the layout of the place and my barber Patrick was very attentive and respectful.  Will definitely return."
+    },
+    {
+      "name": "Miguel T.",
+      "rating": 5,
+      "relative_date_as_shown": "3 days ago",
+      "posted_date": null,
+      "individual_review_url": null,
+      "mentions_patrick": true,
+      "text": "Got recommended this spot, the place has a really nice ambience and my barber Patrick treated me really well! 10/10 recommend"
+    }
+  ],
+  "unresolved_supplied_links": [
+    "https://yelp.to/ZHXqLiDofj",
+    "https://yelp.to/C0afVqTTv3"
+  ]
+}
