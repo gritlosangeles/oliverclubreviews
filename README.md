@@ -1,6 +1,6 @@
 # Oliver Club Review Archive
 
-This is a self-contained static website for GitHub Pages. All 73 qualifying reviews are embedded directly in `index.html`; there is no database, build process, or external JavaScript dependency.
+This is a self-contained static website for GitHub Pages. All 78 qualifying reviews are embedded directly in `index.html`; there is no database, build process, or external JavaScript dependency.
 
 ## Publish on GitHub Pages
 
@@ -22,6 +22,10 @@ After the GitHub Pages address works:
 ## Updating reviews
 
 The review cards are embedded in `index.html`. Replace or regenerate that file when the public review archive changes.
+
+As of December 6, 2026, the published archive contains 24 Google reviews (20 Arts District and all four publicly observed Downtown LA reviews) and 54 Yelp reviews. The three additional Yelp reviews transcribed from owner-provided screenshots are preserved in `pending-reviews.json`; they are not counted or displayed until individual review links are verified. Screenshot-relative dates must not be treated as exact posting dates.
+
+For newly captured relative Google dates, store the observation date in `data-captured-date` and the original relative label in `data-relative-date`. Sorting may use an approximation, but displayed dates remain relative. Do not deduplicate solely by reviewer name: one guest may review both locations.
 
 ## Important
 
